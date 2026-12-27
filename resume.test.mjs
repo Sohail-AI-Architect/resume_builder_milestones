@@ -1,7 +1,7 @@
-const test = require("node:test");
-const assert = require("node:assert/strict");
-const vm = require("node:vm");
-const fs = require("node:fs");
+import test from "node:test";
+import assert from "node:assert/strict";
+import vm from "node:vm";
+import fs from "node:fs";
 
 test("preview treats punctuation literally and restores the same local record", () => {
   const nodes = {};
