@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "None",
+    "strict": true,
+    "types": [],
+    "noEmitOnError": true
+  },
+  "include": [
+    "milestone5/script.ts"
+  ]
+}

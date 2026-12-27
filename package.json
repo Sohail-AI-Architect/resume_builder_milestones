@@ -1,0 +1,14 @@
+{
+  "name": "resume-builder-milestones",
+  "private": true,
+  "scripts": {
+    "test": "node --test",
+    "lint": "eslint .",
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "eslint": "9.39.5",
+    "typescript": "5.9.3",
+    "typescript-eslint": "^8.50.0"
+  }
+}
